@@ -1,0 +1,22 @@
+body {
+    background-color: #ede7f6;
+    font-family: 'Lucida Sans Unicode', sans-serif;
+    text-align: center;
+    padding: 40px;
+}
+
+.video-container {
+    margin: 25px auto;
+}
+
+.animated-box {
+    width: 240px;
+    height: 50px;
+    margin: 35px auto;
+    background-color: #5e35b1;
+    line-height: 50px;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 12px;
+    position: relative;
+}
